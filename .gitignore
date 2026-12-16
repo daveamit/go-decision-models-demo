@@ -1,0 +1,28 @@
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Build outputs
+*.exe
+*.test
+*.out
+/bin/
+/dist/
+/ask
+/defaultrisk
+/eval
+/purpose
+
+# Data and logs: the Lending Club file is not redistributed here, and run logs stay local
+*.csv
+*.log
+/data/
+/verify-runs/
+
+# Ollama model data
+.ollama/
+*.gguf
+*.safetensors
